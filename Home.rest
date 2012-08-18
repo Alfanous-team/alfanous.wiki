@@ -1,1 +1,13 @@
-Welcome to the alfanous wiki!
+Our documentation is written in README files included in code repository:
+
+#. `Alfanous Project <https://github.com/Alfanous-team/alfanous>`_
+
+#. `Application Programming Interface & Console Interface <https://github.com/Alfanous-team/alfanous/tree/master/src/alfanous>`_
+
+#. `JSON output system <https://github.com/Alfanous-team/alfanous/tree/master/src/alfanous-cgi>`_
+
+#. `Desktop Interface <https://github.com/Alfanous-team/alfanous/tree/master/src/alfanous-desktop>`_
+
+#. `Django application <https://github.com/Alfanous-team/alfanous/tree/master/src/alfanous-django>`_
+
+#. `Web user interface <https://github.com/Alfanous-team/alfanous/tree/master/interfaces/web/wui>`_
