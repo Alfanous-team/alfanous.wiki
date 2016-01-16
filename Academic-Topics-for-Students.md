@@ -1,7 +1,6 @@
 ## Graduation Projects
 1. 2 steps search [#187](https://github.com/Alfanous-team/alfanous/issues/187)
 1. Search in hadith [#271](https://github.com/Alfanous-team/alfanous/issues/271)
-1. Search in arabic poetry
 1. Complete the info in the word table, especially Lemma, Stem, Root [#249](https://github.com/Alfanous-team/alfanous/issues/249)
 
 ## Undergraduation Projects
